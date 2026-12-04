@@ -1,0 +1,7 @@
+streamlit
+plotly
+statsmodels
+scipy
+scikit-learn
+pandas
+numpy
